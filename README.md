@@ -1,4 +1,4 @@
-<h1> nya's nixos </h1>
+<h1> <i>nya's nixos</i> </h1>
 
 <h6> my <i><b>nixos</b></i> config wrepo yay yeay </h6>
 
