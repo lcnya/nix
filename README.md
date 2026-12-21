@@ -1,6 +1,6 @@
 | n | i | x |
 |:-:|:-:|:-:|
-| yay | yay |
+|  | nya |  |
 ```
 .nix
 ├── configuration.nix           # main file
