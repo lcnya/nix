@@ -1,8 +1,6 @@
-# nixos yayay
-
-| n | y | a |
+| n | i | x |
 |:-:|:-:|:-:|
-| | |
+| yay | yay |
 ```
 .nix
 ├── configuration.nix           # main file
