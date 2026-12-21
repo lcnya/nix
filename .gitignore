@@ -1,0 +1,10 @@
+result
+result-*
+.direnv/
+*.backup
+*~
+*.swp
+*.swo
+.env
+*.key
+secrets*
