@@ -28,7 +28,7 @@
       pamixer
       playerctl
       adw-gtk3
-      papirus-icon-theme
+      (papirus-icon-theme.override { color = "palebrown"; })
       kdePackages.breeze
       kdePackages.kimageformats
       qt6.qtsensors

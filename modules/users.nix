@@ -25,6 +25,11 @@
 
   security.sudo.enable = true;
 
+  programs.git = {
+    enable = true;
+    config.safe.directory = "/home/nya/.nix";
+  };
+
   users.users."nya" = {
     isNormalUser = true;
     description = "Nya";

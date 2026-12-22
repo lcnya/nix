@@ -105,9 +105,6 @@
 
   # oomd
   systemd.oomd = {
-    enable = true;
-    enableSystemSlice = true;
+    enable = false;
   };
-  systemd.slices.system.sliceConfig.ManagedOOMMemoryPressureLimit = "80%";
-  systemd.user.slices.session.sliceConfig.ManagedOOMPreference = "omit";
 }
