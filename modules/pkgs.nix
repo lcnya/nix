@@ -6,7 +6,6 @@
       (discord.override { withVencord = true; })
       pulseaudio
       papirus-folders
-      flatpak
       vscode
       vlc
       mpv
@@ -74,8 +73,8 @@
       jq
       yazi
       fastfetch
-      btop
       glances
+      btop-cuda
       duf
       tree
       trash-cli
@@ -212,6 +211,8 @@
         ps.textual
       ]))
     ]);
+
+  services.flatpak.enable = true;
 
   systemd.services.flatpak-repo = {
     wantedBy = [ "multi-user.target" ];
