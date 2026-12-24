@@ -11,14 +11,12 @@
       mpv
       easyeffects
       pavucontrol
-      lxqt.pavucontrol-qt
       prismlauncher
       wine
       nautilus
       mousepad
       meld
       flameshot
-      feh
       nsxiv
       zenity
       kdePackages.kdialog
@@ -63,7 +61,6 @@
 
       # ---- terminal n cli ----
       kitty
-      alacritty
       fish
       starship
       zoxide
@@ -84,11 +81,9 @@
       chafa
       cowsay
       cmatrix
-      micro
       nano
       nano-syntax-highlighting
       neovim
-      vim
       git
       gh
       less
@@ -97,7 +92,6 @@
       pv
       socat
       rsync
-      plocate
       lsof
       inotify-tools
       rhash
@@ -108,8 +102,6 @@
       libqalculate
       man-db
       man-pages
-      texinfo
-      bash-completion
       xdg-user-dirs
       xdg-utils
       exiftool
@@ -135,52 +127,22 @@
       smartmontools
       hwinfo
       dmidecode
-      lsscsi
-      sg3_utils
       sysfsutils
       ethtool
-      tpm2-tools
-      efitools
-      logrotate
       lsb-release
-      accountsservice
-      modemmanager
-      networkmanager-openvpn
-      xl2tpd
-      dnsmasq
-      libdvdcss
       libgsf
       libopenraw
       poppler
       ffmpegthumbnailer
       ifuse
       config.boot.kernelPackages.cpupower
-      os-prober
 
       # ---- fs ----
-      btrfs-progs
-      xfsprogs
       e2fsprogs
       dosfstools
       exfatprogs
-      f2fs-tools
-      jfsutils
-      nilfs-utils
-      ntfsprogs
-      ntfs3g
-      mtools
-      nfs-utils
-      fsarchiver
-      cryptsetup
-      lvm2
-      mdadm
-      dmraid
 
-      # ---- firmware ----
-      linux-firmware
-      sof-firmware
-      alsa-firmware
-      alsa-plugins
+      # ---- audio ----
       alsa-utils
 
       # ---- GStreamer ----
@@ -191,12 +153,12 @@
       gst_all_1.gst-plugins-rs
 
       # ---- languages ----
-      nodejs
       perl
-      uv
-      pipx
       rustc
       rust-bindgen
+      nodejs
+      uv
+      pipx
       (python3.withPackages (ps: [
         ps.pip
         ps.defusedxml
