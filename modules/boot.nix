@@ -18,7 +18,17 @@
   boot.kernelParams = [
     "nowatchdog"
     "zswap.enabled=0"
+    "vt.color=0x1f"
   ];
+
+  console.colors = [
+    "000000" "aa0000" "4a7fe0" "aa5500"
+    "0000aa" "aa00aa" "00aaaa" "aaaaaa"
+    "555555" "ff5555" "4a7fe0" "ffff55"
+    "5555ff" "ff55ff" "55ffff" "ffffff"
+  ];
+
+  boot.consoleLogLevel = 7;
 
   boot.kernelModules = [ "tcp_bbr" ];
 
