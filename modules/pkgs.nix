@@ -7,6 +7,7 @@
       pulseaudio
       papirus-folders
       vscode
+      zed-editor
       vlc
       mpv
       easyeffects
