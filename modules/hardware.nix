@@ -15,10 +15,8 @@
 
   hardware.bluetooth.enable = true;
   hardware.i2c.enable = true;
-  hardware.steam-hardware.enable = true;
   services.lact.enable = true;
   services.hardware.openrgb.enable = true;
   services.usbmuxd.enable = true;
-  hardware.usb-modeswitch.enable = true;
   services.upower.enable = true;
 }
