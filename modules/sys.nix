@@ -8,7 +8,6 @@
     variant = "";
   };
 
-  services.printing.enable = true;
   services.fstrim.enable = true;
 
   services.timesyncd = {
