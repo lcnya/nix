@@ -11,11 +11,9 @@
       border_fg = "0x00FFFFFF";
       initial_info_text = null;
       clock = null;
-      show_tty = true;
-      hide_key_hints = true;
-      hide_keyboard_locks = true;
-      hide_version_string = true;
-      animate = false;
+      corner_top_left = null;
+      corner_top_right = null;
+      corner_bottom_left = null;
     };
   };
 
