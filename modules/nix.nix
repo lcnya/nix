@@ -5,8 +5,6 @@
 
     auto-optimise-store = true;
     download-buffer-size = 524288000;
-    keep-outputs = true;
-    keep-derivations = true;
   };
 
   nix.daemonCPUSchedPolicy = "batch";
