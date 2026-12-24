@@ -10,16 +10,6 @@
         keepEnv = true;
         persist = true;
       }
-    ] ++ map (cmd: {
-      users = [ "nya" ];
-      noPass = true;
-      cmd = "/run/current-system/sw/bin/${cmd}";
-    }) [
-      "nixos-rebuild"
-      "nvim"
-      "cat"
-      "grep"
-      "ls"
     ];
   };
 
