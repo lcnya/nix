@@ -8,15 +8,15 @@
   #  options = [ "defaults" "nofail" "x-gvfs-show" ];
   #};
 
-  fileSystems."/mnt/g" = {
-    device = "/dev/disk/by-uuid/92D6BBCDD6BBB039";
-    fsType = "ntfs-3g";
-    options = [ "uid=1000" "gid=100" "nofail" "x-gvfs-show" ];
-  };
+  #fileSystems."/mnt/g" = {
+  #  device = "/dev/disk/by-uuid/92D6BBCDD6BBB039";
+  #  fsType = "ntfs-3g";
+  #  options = [ "uid=1000" "gid=100" "nofail" "x-gvfs-show" ];
+  #};
 
   #fileSystems."/mnt/c" = {
   #  device = "/dev/disk/by-uuid/7808BA9A08BA573A";
   #  fsType = "ntfs-3g";
   #  options = [ "uid=1000" "gid=100" "nofail" "x-gvfs-show" ];
   #};
-}
+#}
