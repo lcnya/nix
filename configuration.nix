@@ -8,7 +8,7 @@
     ./modules/host.nix
     ./modules/sys.nix
     ./modules/nix.nix
-    #./modules/fs.nix
+    ./modules/fs.nix
 
     # hardware
     ./modules/hardware.nix
