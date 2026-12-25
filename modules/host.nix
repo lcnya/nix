@@ -4,7 +4,8 @@
   networking.networkmanager.enable = true;
 
   environment.etc.issue.text = ''
-    Mikuri
+    nya@mikuri
+      init = login.(\l)
  
   '';
 
