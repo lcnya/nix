@@ -112,8 +112,9 @@
       bind
       xhost
 
-      # ---- system tools ----
+      # ---- tools ----
       _7zz
+      ffmpeg
       unrar
       unzip
       zip
