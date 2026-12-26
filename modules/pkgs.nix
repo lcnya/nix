@@ -71,7 +71,6 @@
       jq
       yazi
       fastfetch
-      glances
       btop-cuda
       duf
       tree
