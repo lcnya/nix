@@ -38,8 +38,9 @@
       grim
       slurp
       imagemagick
-      quickshell
-      noctalia
+      (pkgs.quickshell.overrideAttrs (o: {
+        buildInputs = o.buildInputs ++ [ pkgs.qt6.qtimageformats ];
+      }))
       caelestia-cli
       awww
       hypridle
