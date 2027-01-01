@@ -63,6 +63,7 @@
 
       # ---- terminal n cli ----
       kitty
+      leaf-markdown-viewer
       fish
       starship
       zoxide
