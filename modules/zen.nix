@@ -16,6 +16,21 @@
         profiles.Mikuri = {
           path = "mikuri";
           isDefault = true;
+          settings."toolkit.legacyUserProfileCustomizations.stylesheets" = true;
+
+          userChrome = ''
+            #zen-essentials#zen-essentials .tabbrowser-tab[zen-essential="true"][visuallyselected] > .tab-stack > .tab-background::after {
+              inset: 0 !important;
+              width: 100% !important;
+              height: 100% !important;
+              padding: 0 !important;
+              border-radius: 0 !important;
+              mask: none !important;
+              background-size: 100% 100% !important;
+              background-clip: border-box !important;
+            }
+          '';
+
           sine.enable = true;
           sine.mods = [
             "new-icons"
