@@ -1,9 +1,10 @@
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 {
   environment.systemPackages =
     (with pkgs; [
-      # ---- browsers and apps ----
+      # ---- apps ----
       (discord.override { withVencord = true; })
+      inputs.flea.packages.${pkgs.stdenv.hostPlatform.system}.default
       pulseaudio
       papirus-folders
       vscode
